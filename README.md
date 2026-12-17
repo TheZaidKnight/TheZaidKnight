@@ -1,39 +1,76 @@
-# Hi, I'm Zaid Masood 👋
-
-Full-Stack Software Engineer building resilient web applications, distributed microservices, and agentic AI systems. Experienced in architecting production platforms with Next.js, FastAPI, PostgreSQL, and modern LLM frameworks.
-
----
-
-### 🛠️ Core Technical Stack
-
-- **Languages:** TypeScript, JavaScript, Python, C#, SQL
-- **Frontend & UI:** Next.js (App Router), React 19, Tailwind CSS, Recharts, Framer Motion
-- **Backend & APIs:** FastAPI, Node.js, Express, Flask, REST APIs, Server-Sent Events (SSE)
-- **AI & Data:** LangGraph, LangChain, ChromaDB, TensorFlow, Sentence-Transformers, ARIMA/LSTM
-- **Databases & DevOps:** PostgreSQL (Supabase RLS), MongoDB, Docker, CI/CD (GitHub Actions), Playwright, Jest
-
----
-
-### 🚀 Featured Engineering Projects
-
-| Project | Highlights & Architecture | Tech Stack | Code & Demos |
-| :--- | :--- | :--- | :---: |
-| **Enterprise AI CRM** | Multi-tenant CRM architecture with PostgreSQL Row-Level Security (RLS), automated audit logs, and an asynchronous Flask microservice for ML revenue forecasting. | `Next.js 16` `TypeScript` `Supabase` `PostgreSQL` `Flask` `TensorFlow` `Playwright` | [Repository](https://github.com/TheZaidKnight/crm-ai-dashboard.git) |
-| **DocIntel — Legal AI Agent** | Stateful contract intelligence engine utilizing LangGraph for structured extraction and risk scoring, ChromaDB for semantic retrieval, and SSE for citation-grounded streaming. | `FastAPI` `LangGraph` `ChromaDB` `Next.js 15` `React 19` `SQLite` `Tailwind CSS` | [Repository](https://github.com/TheZaidKnight/DocIntel.git) |
-| **Stock Price Forecaster** | Quantitative financial prediction engine evaluating classical statistical models (ARIMA) against deep learning architectures (LSTM) with automated parameter tuning. | `Python` `Flask` `TensorFlow/Keras` `Statsmodels` `MongoDB` `Plotly` | [Repository](https://github.com/TheZaidKnight/Revamped-Stock-Forecaster.git) |
-
----
-
-### 📈 GitHub Ecosystem
-
+<!-- Animated Wave Header -->
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=TheZaidKnight&show_icons=true&theme=tokyonight&hide_border=true" height="150" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TheZaidKnight&layout=compact&theme=tokyonight&hide_border=true" height="150" alt="Top Languages" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:24283b,100:3d59a1&height=190&section=header&text=Hi,%20I'm%20Zaid%20Masood&fontSize=44&fontColor=c0caf5&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Software%20Engineer%20%7C%20Agentic%20AI%20Systems&descAlignY=58&descSize=17&descColor=7aa2f7" width="100%" alt="Header Banner" />
+
+  <!-- Typing SVG Subheader -->
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=7AA2F7&center=true&vCenter=true&width=650&lines=Building+resilient+web+applications;Architecting+distributed+microservices;Shipping+stateful+agentic+AI+systems;Next.js+%E2%80%A2+FastAPI+%E2%80%A2+PostgreSQL+%E2%80%A2+LangGraph" alt="Typing SVG" />
+  </a>
+
+  <br/>
+
+  <!-- Quick Action Badges -->
+  <a href="mailto:zaidmasood144@gmail.com">
+    <img src="https://img.shields.io/badge/Email-zaidmasood144%40gmail.com-7aa2f7?style=for-the-badge&logo=gmail&logoColor=1a1b27" alt="Email" />
+  </a>
+  <a href="https://linkedin.com/in/your-handle">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-bb9af7?style=for-the-badge&logo=linkedin&logoColor=1a1b27" alt="LinkedIn" />
+  </a>
 </div>
 
+<br/>
+
+Full-Stack Software Engineer building resilient web applications, distributed microservices, and agentic AI systems. Experienced in architecting production platforms with **Next.js**, **FastAPI**, **PostgreSQL**, and modern **LLM frameworks**.
+
 ---
 
-### 📬 Connect With Me
+### Core Technical Stack
 
-- **Email:** zaidmasood144@gmail.com
-- **LinkedIn:** [linkedin.com/in/your-handle](https://linkedin.com)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,py,cs,postgres,nextjs,react,tailwind,fastapi,nodejs,express,flask,mongodb,docker,githubactions,jest&theme=dark&perline=8" alt="Tech Stack Icons" />
+</p>
+
+<details>
+  <summary><b>View full stack breakdown (Languages, AI/ML & DevOps)</b></summary>
+  <br/>
+
+  - **Languages:** TypeScript, JavaScript, Python, C#, SQL
+  - **Frontend & UI:** Next.js (App Router), React 19, Tailwind CSS, Recharts, Framer Motion
+  - **Backend & APIs:** FastAPI, Node.js, Express, Flask, REST APIs, Server-Sent Events (SSE)
+  - **AI & Data:** LangGraph, LangChain, ChromaDB, TensorFlow, Sentence-Transformers, ARIMA/LSTM
+  - **Databases & DevOps:** PostgreSQL (Supabase RLS), MongoDB, Docker, CI/CD (GitHub Actions), Playwright, Jest
+
+</details>
+
+---
+
+### Featured Engineering Projects
+
+| Project | Highlights & Architecture | Tech Stack | Code |
+| :--- | :--- | :--- | :---: |
+| **Enterprise AI CRM** | Multi-tenant CRM architecture with PostgreSQL Row-Level Security (RLS), automated audit logs, and an asynchronous Flask microservice for ML revenue forecasting. | `Next.js 16` `TypeScript` `Supabase` `PostgreSQL` `Flask` `TensorFlow` `Playwright` | [Repo](https://github.com/TheZaidKnight/crm-ai-dashboard.git) |
+| **DocIntel — Legal AI Agent** | Stateful contract intelligence engine utilizing LangGraph for structured extraction and risk scoring, ChromaDB for semantic retrieval, and SSE for citation-grounded streaming. | `FastAPI` `LangGraph` `ChromaDB` `Next.js 15` `React 19` `SQLite` `Tailwind CSS` | [Repo](https://github.com/TheZaidKnight/DocIntel.git) |
+| **Stock Price Forecaster** | Quantitative financial prediction engine evaluating classical statistical models (ARIMA) against deep learning architectures (LSTM) with automated parameter tuning. | `Python` `Flask` `TensorFlow/Keras` `Statsmodels` `MongoDB` `Plotly` | [Repo](https://github.com/TheZaidKnight/Revamped-Stock-Forecaster.git) |
+
+---
+
+### GitHub Ecosystem
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=TheZaidKnight&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1b27" height="155" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TheZaidKnight&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b27" height="155" alt="Top Languages" />
+</div>
+
+<br/>
+
+<!-- Animated Contribution Snake (Generated by GitHub Action below) -->
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheZaidKnight/TheZaidKnight/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TheZaidKnight/TheZaidKnight/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/TheZaidKnight/TheZaidKnight/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  </picture>
+</div>
+
+<!-- Animated Wave Footer -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:24283b,100:3d59a1&height=90&section=footer" width="100%" alt="Footer Banner" />
