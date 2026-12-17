@@ -13,7 +13,7 @@
   <a href="mailto:zaidmasood144@gmail.com">
     <img src="https://img.shields.io/badge/Email-zaidmasood144%40gmail.com-7aa2f7?style=for-the-badge&logo=gmail&logoColor=1a1b27" alt="Email" />
   </a>
-  <a href="https://linkedin.com/in/your-handle">
+  <a href="https://linkedin.com/in/zaid-masood-473855265/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-bb9af7?style=for-the-badge&logo=linkedin&logoColor=1a1b27" alt="LinkedIn" />
   </a>
 </div>
