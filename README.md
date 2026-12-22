@@ -51,7 +51,7 @@ Full-Stack Software Engineer building resilient web applications, distributed mi
 | **Enterprise AI CRM** | Multi-tenant CRM architecture with PostgreSQL Row-Level Security (RLS), automated audit logs, and an asynchronous Flask microservice for ML revenue forecasting. | `Next.js 16` `TypeScript` `Supabase` `PostgreSQL` `Flask` `TensorFlow` `Playwright` | [Repo](https://github.com/TheZaidKnight/crm-ai-dashboard.git) |
 | **DocIntel — Legal AI Agent** | Stateful contract intelligence engine utilizing LangGraph for structured extraction and risk scoring, ChromaDB for semantic retrieval, and SSE for citation-grounded streaming. | `FastAPI` `LangGraph` `ChromaDB` `Next.js 15` `React 19` `SQLite` `Tailwind CSS` | [Repo](https://github.com/TheZaidKnight/DocIntel.git) |
 | **Stock Price Forecaster** | Quantitative financial prediction engine evaluating classical statistical models (ARIMA) against deep learning architectures (LSTM) with automated parameter tuning. | `Python` `Flask` `TensorFlow/Keras` `Statsmodels` `MongoDB` `Plotly` | [Repo](https://github.com/TheZaidKnight/Revamped-Stock-Forecaster.git) |
-
+| **Ajaia Docs** | A lightweight collaborative document editor built for the Ajaia AI-Native Full Stack Developer Assignment. Supports rich-text editing, .txt/.md file imports, Markdown export, document sharing, and server-side access control persisted in Supabase PostgreSQL. | `Next.js App Router` `TypeScript` `Tailwind CSS` `Tiptap` `PostgreSQL` | [Repo](https://github.com/TheZaidKnight/ajaia-assessment.git) |
 ---
 
 ### GitHub Ecosystem
